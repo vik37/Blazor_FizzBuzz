@@ -1,0 +1,14 @@
+﻿.fizz {
+    background-color: #d3d3d3;
+    color: var(--cf-dark-color);
+}
+
+.buzz {
+    background-color: #424242;
+    color: var(--cf-light-color);
+}
+
+.fizzBuzz {
+    background-color: #ff993b;
+    color: var(--cf-dark-color);
+}
